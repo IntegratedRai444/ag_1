@@ -5,12 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f3074435-88b1-4599-a193-ae0c83e3df3c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/PythonProject3.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python 1.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PYTHON 2.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python 1.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/python 1.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,6 +28,9 @@
   &quot;associatedIndex&quot;: 5
 }</component>
   <component name="ProjectId" id="30uL5UxvJkbLJgf6xKqomcnb6ci" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -40,7 +40,7 @@
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -66,7 +66,17 @@
       <updated>1754472327514</updated>
       <workItem from="1754472328579" duration="6109000" />
       <workItem from="1755076414202" duration="1644000" />
-      <workItem from="1755146597059" duration="1169000" />
+      <workItem from="1755146597059" duration="2768000" />
+      <workItem from="1755447519659" duration="28000" />
+      <workItem from="1756356874948" duration="2558000" />
+      <workItem from="1756445923126" duration="870000" />
+      <workItem from="1757322974544" duration="600000" />
+      <workItem from="1757400236090" duration="1859000" />
+      <workItem from="1757488277773" duration="287000" />
+      <workItem from="1757495653134" duration="6811000" />
+      <workItem from="1757755335901" duration="725000" />
+      <workItem from="1758004942889" duration="2012000" />
+      <workItem from="1758102326242" duration="1221000" />
     </task>
     <servers />
   </component>
@@ -80,6 +90,11 @@
           <url>file://$PROJECT_DIR$/python 1.ipynb</url>
           <line>43</line>
           <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
+          <url>file://$PROJECT_DIR$/PYTHON 2.ipynb</url>
+          <line>1</line>
+          <option name="timeStamp" value="4" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
